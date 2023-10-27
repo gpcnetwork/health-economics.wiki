@@ -1,5 +1,6 @@
-###DRAFT###
-GPC is interested in Health Economics research.
+### GPC is interested in the area of Health Economics research.
+
+See [Avenues for Strengthening PCORnet’s Capacity to Advance Patient-Centered Economic Outcomes in Patient-Centered Outcomes Research (PCOR)](https://github.com/gpcnetwork/health-economics/files/13193210/nihms-1929670.pdf)
 
 **Economic Outcomes and PCORI**
 
@@ -42,47 +43,41 @@ Pharmacy Benefits and Retail Pharmacy Data
 
 We are exploring whether will our work will align with the [Broad Pragmatic Studies Category 3](https://www.pcori.org/funding-opportunities/announcement/broad-pragmatic-studies-funding-announcement-2023-standing-pfa-cycle-2-2023) 
 
-We had an initial call with potentially interested collaborators.
+### Initial call with potentially interested collaborators.
 Attendees: 
 
 Name | Email |Area of Interest
 --|--|--
-Elmer Bernstam | Elmer.V.Bernstam@uth.tmc.edu | Background in Biomedical informatics and Internal Medicine. GPC site leader at UT Houston. Has a strong interest in refined computable phenotype for health economics analysis.
+Elmer Bernstam | Elmer.V.Bernstam@uth.tmc.edu | Background in Biomedical informatics and Internal Medicine. GPC site leader at UT Houston who has a strong interest in refined computable phenotype for health economics analysis.
 Deandra Cassone | cassoned@health.missouri.edu | Administrative Director and Project manager for the GPC with a background in Industrial Engineering.
 Rigoberto Delgado | Rigoberto.I.Delgado@uth.tmc.edu | Cost effectiveness in elderly and emergency care populations with an interest in linkage to Visient data.
-Christopher Garmon | garmonc@umkc.edu | Surprise med bills hospital mergers
-Andele Jolly | ajolly@stlouisihn.org | Health equity and federally qualified health centers executive
-Huzaifa Khan | hkg8b@mail.missouri.edu | MU PhD student developing LOINC document ontologies and building the master cost table
-Liisa Laine | lainel@missouri.edu | The impact of health information technology on care coordination, provider competition, and causal inference. Interested in subscripts, prescribing data.
-Trevor Mandy | tjm4q2@health.missouri.edu | MU PhD student and Health Systems Analyst for MU health care. Working on in the areas of using Cystic Fibrosis as a test case for consequences with change in CF patients on new therapies and cost analysis.
-Tamara McMahon | tamara.mcmahon@umkc.edu | Senior Clinical Informatician
-Yahia Mohamed | ym3xb@mail.umkc.edu | UMKC PhD student working on data quality across EHR linked with medical claims data.
+Christopher Garmon | garmonc@umkc.edu | Assistant Professor of Health Administration studying surprise medical bills and hospital mergers.
+Andwele Jolly | ajolly@stlouisihn.org | President & CEO at St Louis Integrated Health Network working in the areas of health equity and federally qualified health centers.
+Huzaifa Khan | hkg8b@mail.missouri.edu | MU PhD student developing LOINC document ontologies and building the master cost table.
+Liisa Laine | lainel@missouri.edu | Assistant Professor of Economics studying the impact of health information technology on care coordination, provider competition, and causal inference. She is interested in subscripts, prescribing data.
+Trevor Mandy | tjm4q2@health.missouri.edu | MU PhD student and Health Systems Analyst for MU health care working on in the areas of using Cystic Fibrosis as a test case for consequences with change in CF patients on new therapies and cost analysis.
+Tamara McMahon | tamara.mcmahon@umkc.edu | Senior Clinical Informatician in the UMKC Department of Biomedical and Health Informatics.
+Yahia Mohamed | ym3xb@mail.umkc.edu | UMKC PhD student working on data quality across EHRs linked with medical claims data.
 Mary C Schroeder | mary-schroeder@uiowa.edu | A longstanding GPC researcher with an R01 using GROUSE for rural health and pharmacy research.
-Xing Song | xsm7f@health.missouri.edu | Biomedical Informatics and Statistics faculty, Leads GROUSE and machine learning discovery.
-Christine Spinka | spinkac@missouri.edu | GPC lead data scientist for data quality and GROUSE support
-Russ Waitman | russ.waitman@health.missouri.edu |
-George Wehby | george-wehby@uiowa.edu | Health economics and interest in social determinants of health.
+Xing Song | xsm7f@health.missouri.edu | MU Biomedical Informatics and Statistics faculty leading GROUSE and machine learning discovery.
+Christine Spinka | spinkac@missouri.edu | GPC lead data scientist for data quality and GROUSE support.
+Russ Waitman | russ.waitman@health.missouri.edu | PI for the GPC interested in health economics.
+George Wehby | george-wehby@uiowa.edu | Head of the Department of Health Management & Policy working in health economics and with an interest in social determinants of health.
 
+Additionally we met with Tina Shin, a Professor in Radiation Oncology at UCLA is director for the health informatics. She is interested in cost of cancer care and financial toxicity as well as financial social determinants of health such as the ability to incorporate credit score.
 
-Additionally we met with UCLA. Tina Shin is director for the health informatics. She is interested in cost of cancer care and financial toxicity as well as financial social determinants of health such as the ability to incorporate credit score.
+### GPC has an evolving infrastructure to support health economics research.
 
-Describe current capabilities
-What is work in process
-What is work envisioned
-Potential interests
+In production
+* EHR contains over 30 million patients 
+* Individual linkage to Claims data
+* Area level measures available but they still need to be linked in i2b2.
 
-GPC evolving infrastructure to support health econ
-Production: EHR 30 M 
+In development
+* Cost table
+* Individual level social determinants of health in pilot for MU only right now. Roughly 800K patients with roughly 100 variables. Christie Spinka is point person on this work with contributions from Russ Waitman, Xing Song, Xiaofan Niu)
 
-Production: Individual linkage
-
-In development: develop cost table
-
-Individual level social determinants in pilot for MU only right now. ~800K patients ~100 variables (Spinka is point with Russ, Song, Xiaofan)
-
-Vision is only conceptual but prior work by KS (look to see if code is on KU GitHub page). Need to reengage visiant with respect to out of pocket patient cost/acct receivable.
-
-Production: area level measures. They need to be linked in i2b2
-
-Pharmacy: many sites populate with surescripts but we have not done data analysis on it yet.
+Future
+* Incorporating Vizient data is currently conceptual at MU, but prior work completed by KUMC. We need to reengage Vizient with respect to out of pocket patient cost and accounts receivable.
+* Many sites populate with Surescripts pharmacy but we have not done data analysis on it yet.
 
